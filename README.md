@@ -1,3 +1,5 @@
+Video Link
+https://drive.google.com/file/d/14ycX8n0IU5-RBUVgSsqvH-3ydC9Y5vtf/view?usp=sharing
 while loop
 <img width="1919" height="1079" alt="while-loop" src="https://github.com/user-attachments/assets/bac94790-95d6-4a27-95d8-a969f1cf8546" />
 do-while loop
@@ -22,5 +24,3 @@ Fibonicca Series
 <img width="1919" height="1079" alt="Fibonicca-series" src="https://github.com/user-attachments/assets/93f2fc5e-34bb-4774-847b-5b90ff569899" />
 elseif ladder for days
 <img width="1919" height="1079" alt="days-ladder" src="https://github.com/user-attachments/assets/bcb21804-794f-4440-9918-c84619da5d88" />
-Video Link
-https://drive.google.com/file/d/14ycX8n0IU5-RBUVgSsqvH-3ydC9Y5vtf/view?usp=sharing
