@@ -1,0 +1,32 @@
+<script>
+
+    const user = 'raj';
+    let pass = '6689';
+
+    let username = prompt("Enter Username")
+    let password = prompt("Enter Password")
+
+    if (username == user) {
+        if (password == pass) {
+
+            let check = confirm("You Wan't to change the Password")
+            let newpassword = prompt("Enter New Password")
+            let confirmpassword = prompt("Enter Confirm Password")
+
+            if (newpassword == confirmpassword) {
+                pass = confirmpassword
+            } else {
+                console.log("New & Confirm Password Doesn't Match.");
+            }
+
+        } else {
+            console.log("Wrong Password");
+        }
+    } else {
+        console.log("Wrong User!");
+    }
+
+    console.log(`username: ${user}`);
+    console.log(`password: ${pass}`);
+
+</script>
