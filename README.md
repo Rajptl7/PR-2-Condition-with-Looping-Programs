@@ -1,5 +1,7 @@
 Video Link
 https://drive.google.com/file/d/14ycX8n0IU5-RBUVgSsqvH-3ydC9Y5vtf/view?usp=sharing
+
+
 while loop
 <img width="1919" height="1079" alt="while-loop" src="https://github.com/user-attachments/assets/bac94790-95d6-4a27-95d8-a969f1cf8546" />
 do-while loop
